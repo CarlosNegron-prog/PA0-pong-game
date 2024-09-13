@@ -21,16 +21,16 @@ def ball_movement():
         if abs(ball.bottom - player.top) < 10:  # Check if ball hits the top of the paddle
             # TODO Task 2: Fix score to increase by 1
             score = score +1# Increase player score
-            ball_speed_y *= -1  # Reverse ball's vertical direction
+            ball_speed_y *= -1 # Reverse ball's vertical direction
             # TODO Task 3: Increase the ball's speed by x
 
     # Ball collision with top boundary
     if ball.top <= 0:
-        ball_speed_y *= -1  # Reverse ball's vertical direction
+        ball_speed_y *= -1.03  # Reverse ball's vertical direction
 
     # Ball collision with left and right boundaries
     if ball.left <= 0 or ball.right >= screen_width:
-        ball_speed_x *= -1
+        ball_speed_x *= -1.03
 
     # Ball goes below the bottom boundary (missed by player)
     if ball.bottom > screen_height:

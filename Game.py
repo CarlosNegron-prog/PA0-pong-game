@@ -92,7 +92,7 @@ start = False  # Indicates if the game has started
 while True:
     # Event handling
     # TODO Task 4: Add your name
-    name = "John Doe"
+    name = "Carlos Negron"
     for event in pygame.event.get():
         if event.type == pygame.QUIT:  # Quit the game
             pygame.quit()
@@ -122,6 +122,10 @@ while True:
     player_text = basic_font.render(f'{score}', False, light_grey)  # Render player score
     screen.blit(player_text, (screen_width/2 - 15, 10))  # Display score on screen
 
+
     # Update display
     pygame.display.flip()
     clock.tick(60)  # Maintain 60 frames per second
+
+
+
